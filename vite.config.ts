@@ -7,7 +7,7 @@ import {defineConfig} from 'vite';
 export default defineConfig(() => {
   return {
     // This project is published at the root of a USERNAME.github.io repository.
-    base: '/',
+    base: '/toska-kahve/',
     plugins: [
       react(),
       tailwindcss(),
