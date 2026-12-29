@@ -1,0 +1,169 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "story": "Cerita Kami",
+    "menu": "Menu",
+    "gallery": "Galeri",
+    "community": "Komunitas",
+    "contact": "Kontak",
+    "roastery": "Roastery",
+    "bantul": "Bantul",
+    "wates": "Wates",
+    "about": "Tentang",
+    "reserve": "Reservasi",
+    "directions": "Petunjuk Arah",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "openMenu": "Buka navigasi",
+    "closeMenu": "Tutup navigasi"
+  },
+  "common": {
+    "openNow": "Buka sekarang",
+    "closedNow": "Sedang tutup",
+    "hoursShort": "08:00–24:00 WIB",
+    "typicalSpend": "Kisaran Rp 25.000–50.000",
+    "reviews": "ulasan Google",
+    "viewBranch": "Detail cabang",
+    "getDirections": "Petunjuk Arah",
+    "orderWhatsapp": "Pesan via WhatsApp",
+    "priceTodo": "Lihat menu lengkap",
+    "bestSeller": "Signature",
+    "chooseBranchTitle": "Pilih cabang terlebih dahulu",
+    "chooseBranchSubtitle": "Tentukan cabang Toska Kahve yang ingin Anda tuju atau hubungi.",
+    "whatsappUnconfirmedNote": "Hubungi kami langsung melalui WhatsApp.",
+    "copy": "Salin",
+    "copied": "Tersalin",
+    "close": "Tutup",
+    "ownerChecklistLink": "",
+    "realPhotosNote": "",
+    "expandPhoto": "Lihat lebih besar",
+    "previous": "Sebelumnya",
+    "next": "Berikutnya"
+  },
+  "home": {
+    "heroEyebrow": "Specialty Coffee & Roastery · Bantul & Wates, Yogyakarta",
+    "heroHeadline": "Tempat untuk pulang. Secangkir kopi untuk dikenang.",
+    "heroSub": "Di Toska Kahve, setiap cangkir lahir dari ketekunan, latihan, dan perhatian sebuah tim yang mencintai pekerjaannya. Datanglah untuk menikmati waktu tenang, berbincang lebih lama, atau menemukan tempat akrab yang terasa seperti rumah kedua.",
+    "heroConfirmNote": "",
+    "heroCtaPrimary": "Jelajahi Menu",
+    "heroCtaSecondary": "Kenali Cerita Kami",
+    "heroPhotoCaption": "Pengalaman Toska Kahve",
+    "proof": {
+      "bantulLabel": "Bantul · 29 Des 2026",
+      "watesLabel": "Wates · 29 Des 2026",
+      "hoursLabel": "Buka setiap hari",
+      "sinceLabel": "Dua cabang",
+      "sinceSub": "Bantul & Wates"
+    },
+    "storyTitle": "Lebih dari kopi. Tempat yang terasa seperti rumah.",
+    "storyLead": "Tempat yang berarti dibangun dari perjuangan, ketulusan, dan orang-orang yang selalu memberikan yang terbaik.",
+    "storyBody": "Toska Kahve tumbuh melalui perjalanan kerja keras, proses belajar, dan kecintaan bersama pada secangkir kopi yang disajikan dengan baik. Di balik setiap cangkir ada tim yang memperhatikan setiap detail: menyiapkan pesanan dengan sepenuh hati, menyambut setiap pengunjung dengan hangat, dan menjadikan momen sederhana terasa istimewa. Bagi kami, kedai kopi bukan sekadar tempat untuk singgah. Ini adalah ruang untuk merasa nyaman, bertemu orang tersayang, fokus bekerja, merayakan hal-hal kecil, atau sekadar mengambil jeda. Baik di Bantul maupun Wates, kami ingin Anda merasakan hal yang sama: selalu ada tempat untuk Anda di sini. Toska Kahve — rumah kedua, dalam setiap cangkir.",
+    "storyCta": "Baca cerita lengkap",
+    "storyRoasteryCta": "Lihat roastery & biji kopi",
+    "bestSellersTitle": "Menu Pilihan",
+    "bestSellersSub": "Jelajahi beberapa pilihan favorit Toska Kahve, lalu buka menu lengkap untuk melihat seluruh sajian dan harga terbaru.",
+    "bestSellersCta": "Buka menu lengkap & pesan",
+    "dessertPendingNote": "",
+    "galleryTitle": "Galeri Ruang & Seduhan",
+    "gallerySub": "Klik foto mana pun untuk membuka tampilan layar penuh. Slot ini siap menerima foto asli dari folder /public/images/.",
+    "roasteryTitle": "Dari Biji ke Cangkir",
+    "roasterySub": "Tiga tahap di balik pengalaman kopi Toska Kahve.",
+    "roasteryCta": "Jelajahi roastery",
+    "communityTitle": "Komunitas & Instagram",
+    "communitySub": "Ikuti cerita, kopi, dan momen sehari-hari dari komunitas Toska Kahve.",
+    "communityCta": "Ikuti Toska Kahve di Instagram",
+    "communityShareHint": "Tag @toska_kahve saat membagikan momen Anda bersama kami.",
+    "contactTitle": "Lokasi & Kontak",
+    "contactSub": "Dua cabang di Yogyakarta dengan status buka/tutup otomatis mengikuti waktu WIB (Asia/Jakarta).",
+    "faqTitle": "Pertanyaan Umum",
+    "faqItems": [
+      {
+        "q": "Apakah tersedia Wi-Fi?",
+        "a": "Ya. Wi-Fi tersedia dan dapat digunakan oleh pengunjung."
+      },
+      {
+        "q": "Metode pembayaran apa saja yang diterima?",
+        "a": "Kami menerima semua metode pembayaran yang tersedia di kedai. Tim kami siap membantu."
+      },
+      {
+        "q": "Apakah tersedia layanan pesan antar?",
+        "a": "Ya, layanan pesan antar tersedia. Hubungi cabang pilihan Anda melalui WhatsApp untuk memesan."
+      },
+      {
+        "q": "Bisakah saya reservasi meja atau menanyakan acara?",
+        "a": "Tentu. Kirim pesan WhatsApp ke cabang pilihan Anda dan tim kami akan membantu."
+      }
+    ]
+  },
+  "menuPage": {
+    "title": "Menu",
+    "subtitle": "Jelajahi menu berdasarkan kategori, atau buka menu lengkap untuk melihat seluruh pilihan dan harga terbaru.",
+    "searchPlaceholder": "Cari kopi, matcha, makanan...",
+    "branchFilterLabel": "Cabang:",
+    "allBranchesNote": "Menampilkan menu di",
+    "emptyTitle": "Menu tidak ditemukan",
+    "emptyBody": "Coba kata kunci lain atau kembali ke kategori Semua.",
+    "addToBag": "Tambah",
+    "bagTitle": "Daftar Pesan WhatsApp",
+    "bagEmpty": "Pilih menu untuk menyusun pesan WhatsApp.",
+    "bagSend": "Kirim ke WhatsApp",
+    "deliveryTitle": "Pesan Antar",
+    "deliverySub": "Layanan pesan antar tersedia. Hubungi cabang secara langsung untuk memesan.",
+    "clearSearch": "Reset pencarian"
+  },
+  "roasteryPage": {
+    "title": "Roastery & Biji Kopi",
+    "subtitle": "Pemasok biji kopi sangrai dari Bantul untuk seduh rumahan dan kebutuhan kedai.",
+    "beansTitle": "Daftar Biji Kopi Sangrai",
+    "filterBrewLabel": "Metode seduh:",
+    "allBrew": "Semua",
+    "wholesaleTitle": "Tanya Biji Kopi & Grosir",
+    "wholesaleBody": "Untuk kedai kopi, restoran, atau seduh harian di rumah, sampaikan kebutuhan Anda langsung lewat WhatsApp.",
+    "wholesaleCta": "Tanya via WhatsApp"
+  },
+  "branchPage": {
+    "address": "Alamat",
+    "hours": "Jam buka",
+    "phone": "Telepon",
+    "typicalSpend": "Kisaran harga",
+    "rating": "Rating Google",
+    "facilities": "Fasilitas",
+    "delivery": "Pesan antar",
+    "mapNote": "Buka Google Maps untuk petunjuk arah ke cabang ini.",
+    "backHome": "Kembali ke beranda",
+    "switchOther": "Lihat cabang lain"
+  },
+  "aboutPage": {
+    "title": "Tentang Toska Kahve",
+    "subtitle": "Rumah kopi yang hangat, dibangun melalui perjuangan, kerja tim, dan perhatian dalam setiap cangkir.",
+    "storyTitle": "Cerita Kami",
+    "storyBody": "Setiap cerita dimulai dari tekad untuk terus melangkah. Toska Kahve tumbuh melalui kerja keras, kesabaran, dan komitmen untuk mengerjakan setiap hal dengan sepenuh hati. Kenikmatan yang dirasakan dalam secangkir kopi didukung oleh banyak tangan yang bekerja dengan penuh perhatian — mulai dari menyiapkan ruang hingga tim di balik bar yang membuat setiap kunjungan terasa dekat.",
+    "teamTitle": "Tim & Barista",
+    "teamBody": "Tim adalah jantung Toska Kahve. Setiap hari, mereka bekerja dengan fokus, ketelitian, dan keramahan yang tulus — agar setiap pengunjung disambut dengan hangat, setiap pesanan ditangani dengan baik, dan setiap kunjungan terasa akrab.",
+    "sourcingTitle": "Sumber Biji Kopi",
+    "sourcingBody": "Kami percaya pengalaman kopi yang baik lahir dari rasa hormat pada proses dan perhatian di setiap tahap. Dari persiapan hingga sajian terakhir, tujuan kami sederhana: menyajikan dengan konsisten, sepenuh hati, dan bangga.",
+    "visitTitle": "Kunjungi Kami"
+  },
+  "reservePage": {
+    "title": "Reservasi & Acara",
+    "subtitle": "Formulir ini membuka WhatsApp dengan pesan terisi otomatis — tanpa perlu server atau akun.",
+    "confirmRule": "Kirim permintaan Anda langsung ke tim cabang melalui WhatsApp.",
+    "name": "Nama",
+    "namePlaceholder": "Nama lengkap Anda",
+    "branch": "Pilih cabang",
+    "date": "Tanggal",
+    "time": "Jam (WIB)",
+    "guests": "Jumlah tamu",
+    "note": "Catatan (opsional)",
+    "notePlaceholder": "Contoh: area rooftop, colokan listrik, atau acara komunitas",
+    "submit": "Kirim via WhatsApp",
+    "previewTitle": "Pratinjau Pesan WhatsApp",
+    "rulesNote": "Tim kami siap membantu reservasi atau pertanyaan mengenai acara."
+  },
+  "footer": {
+    "tagline": "Specialty coffee shop & roastery di Bantul dan Wates, Yogyakarta.",
+    "pagesTitle": "Navigasi",
+    "privacyNote": "",
+    "placeholderNote": ""
+  }
+}

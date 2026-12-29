@@ -1,0 +1,95 @@
+{
+  "status": "published",
+  "note": {
+    "id": "Hubungi tim Toska Kahve untuk informasi biji kopi dan ketersediaan.",
+    "en": "Contact the Toska Kahve team for bean availability and details."
+  },
+  "schemaSlots": [
+    {
+      "id": "bean-slot-1",
+      "origin": "",
+      "process": "",
+      "roastLevel": "",
+      "brewMethod": "Filter",
+      "weight": "",
+      "price": null,
+      "notes": {
+        "id": "Hubungi tim kami untuk informasi lebih lanjut.",
+        "en": "Contact our team for more information."
+      }
+    },
+    {
+      "id": "bean-slot-2",
+      "origin": "",
+      "process": "",
+      "roastLevel": "",
+      "brewMethod": "Espresso / House Blend",
+      "weight": "",
+      "price": null,
+      "notes": {
+        "id": "Hubungi tim kami untuk informasi lebih lanjut.",
+        "en": "Contact our team for more information."
+      }
+    },
+    {
+      "id": "bean-slot-3",
+      "origin": "",
+      "process": "",
+      "roastLevel": "",
+      "brewMethod": "Omni / All-purpose",
+      "weight": "",
+      "price": null,
+      "notes": {
+        "id": "Hubungi tim kami untuk informasi lebih lanjut.",
+        "en": "Contact our team for more information."
+      }
+    }
+  ],
+  "roastSteps": [
+    {
+      "id": "roast",
+      "title": {
+        "id": "01. Sangrai",
+        "en": "01. Roast"
+      },
+      "body": {
+        "id": "Aktivitas sangrai di Roastery Bantul. Detail mesin, kapasitas batch, dan jadwal sangrai.",
+        "en": "Roasting at the Bantul roastery. Roaster model, batch capacity, and roast schedule."
+      },
+      "photoCaption": {
+        "id": "Foto proses sangrai",
+        "en": "Roasting process photo"
+      }
+    },
+    {
+      "id": "brew",
+      "title": {
+        "id": "02. Seduh",
+        "en": "02. Brew"
+      },
+      "body": {
+        "id": "Disajikan sebagai espresso, kopi susu signature, maupun filter manual.",
+        "en": "Served as espresso, signature milk coffee, and manual filter."
+      },
+      "photoCaption": {
+        "id": "Foto barista menyeduh",
+        "en": "Barista brewing photo"
+      }
+    },
+    {
+      "id": "cup",
+      "title": {
+        "id": "03. Cangkir",
+        "en": "03. Cup"
+      },
+      "body": {
+        "id": "Tersaji setiap hari pukul 08:00–24:00 WIB untuk menemani kerja, diskusi, atau singgah santai.",
+        "en": "Served daily from 08:00 to 24:00 WIB for focused work, gatherings, or unhurried stops."
+      },
+      "photoCaption": {
+        "id": "Foto sajian cangkir",
+        "en": "Served cup photo"
+      }
+    }
+  ]
+}

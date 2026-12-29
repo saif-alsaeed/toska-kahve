@@ -1,0 +1,189 @@
+{
+  "priceSourceNote": {
+    "id": "Untuk daftar lengkap dan harga terbaru, silakan buka menu resmi.",
+    "en": "Open the official menu for the complete selection and current prices."
+  },
+  "categories": [
+    {
+      "id": "all",
+      "label": {
+        "id": "Semua",
+        "en": "All"
+      }
+    },
+    {
+      "id": "coffee",
+      "label": {
+        "id": "Kopi",
+        "en": "Coffee"
+      }
+    },
+    {
+      "id": "hot",
+      "label": {
+        "id": "Minuman Panas",
+        "en": "Hot Drinks"
+      }
+    },
+    {
+      "id": "cold",
+      "label": {
+        "id": "Minuman Dingin",
+        "en": "Cold Drinks"
+      }
+    },
+    {
+      "id": "desserts",
+      "label": {
+        "id": "Dessert & Makanan",
+        "en": "Desserts & Food"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "es-kopi-toska",
+      "name": "Es Kopi Toska",
+      "category": "coffee",
+      "filterTags": [
+        "coffee",
+        "cold"
+      ],
+      "bestSeller": true,
+      "priceDineIn": null,
+      "branches": [
+        "bantul",
+        "wates"
+      ],
+      "description": {
+        "id": "Minuman kopi khas Toska Kahve.",
+        "en": "A Toska Kahve signature coffee."
+      },
+      "photo": null,
+      "photoCaption": {
+        "id": "Foto Es Kopi Toska",
+        "en": "Es Kopi Toska photo"
+      }
+    },
+    {
+      "id": "es-kopi-kokap",
+      "name": "Es Kopi Kokap",
+      "category": "coffee",
+      "filterTags": [
+        "coffee",
+        "cold"
+      ],
+      "bestSeller": true,
+      "priceDineIn": null,
+      "branches": [
+        "bantul",
+        "wates"
+      ],
+      "description": {
+        "id": "Pilihan kopi susu yang menyegarkan.",
+        "en": "A refreshing milk coffee choice."
+      },
+      "photo": null,
+      "photoCaption": {
+        "id": "Foto Es Kopi Kokap",
+        "en": "Es Kopi Kokap photo"
+      }
+    },
+    {
+      "id": "salted-butterscotch",
+      "name": "Salted Butterscotch",
+      "category": "coffee",
+      "filterTags": [
+        "coffee",
+        "cold",
+        "hot"
+      ],
+      "bestSeller": true,
+      "priceDineIn": null,
+      "branches": [
+        "bantul",
+        "wates"
+      ],
+      "description": {
+        "id": "Perpaduan kopi dengan sentuhan salted butterscotch.",
+        "en": "Coffee with a salted butterscotch touch."
+      },
+      "photo": null,
+      "photoCaption": {
+        "id": "Foto Salted Butterscotch",
+        "en": "Salted Butterscotch photo"
+      }
+    },
+    {
+      "id": "filter-coffee",
+      "name": "Filter Coffee",
+      "category": "coffee",
+      "filterTags": [
+        "coffee",
+        "hot"
+      ],
+      "bestSeller": true,
+      "priceDineIn": null,
+      "branches": [
+        "bantul",
+        "wates"
+      ],
+      "description": {
+        "id": "Nikmati karakter kopi melalui metode seduh manual.",
+        "en": "Discover coffee character through a manual brew."
+      },
+      "photo": null,
+      "photoCaption": {
+        "id": "Foto seduh Filter Coffee",
+        "en": "Filter Coffee pour-over photo"
+      }
+    },
+    {
+      "id": "matcha",
+      "name": "Matcha",
+      "category": "hot",
+      "filterTags": [
+        "hot",
+        "cold"
+      ],
+      "bestSeller": true,
+      "priceDineIn": null,
+      "branches": [
+        "bantul",
+        "wates"
+      ],
+      "description": {
+        "id": "Pilihan non-kopi untuk dinikmati kapan saja.",
+        "en": "A non-coffee favourite to enjoy any time."
+      },
+      "photo": null,
+      "photoCaption": {
+        "id": "Foto Matcha",
+        "en": "Matcha photo"
+      }
+    },
+    {
+      "id": "chicken-katsu-curry",
+      "name": "Chicken Katsu Curry",
+      "category": "desserts",
+      "filterTags": [
+        "desserts"
+      ],
+      "bestSeller": true,
+      "priceDineIn": null,
+      "branches": [
+        "bantul",
+        "wates"
+      ],
+      "description": {
+        "id": "Hidangan curry dengan chicken katsu.",
+        "en": "A curry dish served with chicken katsu."
+      },
+      "photo": null,
+      "photoCaption": {
+        "id": "Foto Chicken Katsu Curry",
+        "en": "Chicken Katsu Curry photo"
+      }
+    }
+  ]
+}

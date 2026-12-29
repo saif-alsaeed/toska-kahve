@@ -1,0 +1,189 @@
+{
+  "brand": {
+    "name": "Toska Kahve",
+    "openSince": "2017",
+    "openSinceConfirmed": false,
+    "instagramHandle": "toska_kahve",
+    "instagramUrl": "https://www.instagram.com/toska_kahve/"
+  },
+  "branches": [
+    {
+      "id": "bantul",
+      "slug": "/bantul",
+      "name": {
+        "id": "Roastery (Bantul)",
+        "en": "Roastery (Bantul)"
+      },
+      "shortName": "Bantul",
+      "role": {
+        "id": "Kedai & Roastery",
+        "en": "Coffee shop & Roastery"
+      },
+      "address": "Jl. KH Wahid Hasyim No.24, Bejen, Bantul 55712",
+      "city": "Bantul, Yogyakarta",
+      "phoneDisplay": "+62 856-4130-1354",
+      "phoneRaw": "6285641301354",
+      "whatsappConfirmed": true,
+      "hours": {
+        "label": {
+          "id": "Setiap hari 08:00–24:00 WIB",
+          "en": "Daily 08:00–24:00 WIB"
+        },
+        "openHour": 8,
+        "closeHour": 24,
+        "timezone": "Asia/Jakarta"
+      },
+      "googleRating": {
+        "score": "4.9",
+        "reviews": 423,
+        "reviewsFormattedId": "423",
+        "reviewsFormattedEn": "423",
+        "asOf": "29 Dec 2026"
+      },
+      "typicalSpend": {
+        "id": "Rp 25.000–50.000",
+        "en": "Rp 25,000–50,000"
+      },
+      "coordinates": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Toska+Kahve+Jl.+KH+Wahid+Hasyim+No.24+Bejen+Bantul+55712",
+      "delivery": {
+        "gofood": null,
+        "grabfood": null,
+        "shopeefood": null,
+        "note": {
+          "id": "Layanan pesan antar tersedia. Hubungi cabang melalui WhatsApp untuk memesan.",
+          "en": "Delivery is available. Contact the branch on WhatsApp to place an order."
+        }
+      },
+      "facilities": [
+        {
+          "key": "roastery",
+          "confirmed": true,
+          "id": "Roastery di tempat",
+          "en": "On-site roastery"
+        },
+        {
+          "key": "rooftop",
+          "confirmed": true,
+          "id": "Area rooftop",
+          "en": "Rooftop seating"
+        },
+        {
+          "key": "wifi",
+          "confirmed": true,
+          "id": "Wi-Fi tersedia",
+          "en": "Wi-Fi available"
+        }
+      ],
+      "photoSlots": [
+        {
+          "id": "bantul-front",
+          "label": {
+            "id": "Tampak depan Bantul",
+            "en": "Bantul storefront"
+          },
+          "ratio": "aspect-[16/10]"
+        },
+        {
+          "id": "bantul-rooftop",
+          "label": {
+            "id": "Area rooftop Bantul",
+            "en": "Bantul rooftop"
+          },
+          "ratio": "aspect-[4/3]"
+        },
+        {
+          "id": "bantul-roaster",
+          "label": {
+            "id": "Mesin sangrai & bar",
+            "en": "Roaster & espresso bar"
+          },
+          "ratio": "aspect-[4/3]"
+        }
+      ]
+    },
+    {
+      "id": "wates",
+      "slug": "/wates",
+      "name": {
+        "id": "Coffee shop (Wates)",
+        "en": "Coffee shop (Wates)"
+      },
+      "shortName": "Wates",
+      "role": {
+        "id": "Kedai Kopi",
+        "en": "Coffee shop"
+      },
+      "address": "Jl. Bhayangkara No.17, Wates, Kulon Progo 55651",
+      "city": "Wates, Kulon Progo",
+      "phoneDisplay": "+62 822-4353-9621",
+      "phoneRaw": "6282243539621",
+      "whatsappConfirmed": true,
+      "hours": {
+        "label": {
+          "id": "Setiap hari 08:00–24:00 WIB",
+          "en": "Daily 08:00–24:00 WIB"
+        },
+        "openHour": 8,
+        "closeHour": 24,
+        "timezone": "Asia/Jakarta"
+      },
+      "googleRating": {
+        "score": "4.8",
+        "reviews": 1095,
+        "reviewsFormattedId": "1.095",
+        "reviewsFormattedEn": "1,095",
+        "asOf": "29 Dec 2026"
+      },
+      "typicalSpend": {
+        "id": "Rp 25.000–50.000",
+        "en": "Rp 25,000–50,000"
+      },
+      "coordinates": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Toska+Kahve+Jl.+Bhayangkara+No.17+Wates+Kulon+Progo+55651",
+      "delivery": {
+        "gofood": null,
+        "grabfood": null,
+        "shopeefood": null,
+        "note": {
+          "id": "Layanan pesan antar tersedia. Hubungi cabang melalui WhatsApp untuk memesan.",
+          "en": "Delivery is available. Contact the branch on WhatsApp to place an order."
+        }
+      },
+      "facilities": [
+        {
+          "key": "wifi",
+          "confirmed": true,
+          "id": "Wi-Fi tersedia",
+          "en": "Wi-Fi available"
+        }
+      ],
+      "photoSlots": [
+        {
+          "id": "wates-front",
+          "label": {
+            "id": "Tampak depan Wates",
+            "en": "Wates storefront"
+          },
+          "ratio": "aspect-[16/10]"
+        },
+        {
+          "id": "wates-interior",
+          "label": {
+            "id": "Ruang dalam Wates",
+            "en": "Wates interior"
+          },
+          "ratio": "aspect-[4/3]"
+        },
+        {
+          "id": "wates-bar",
+          "label": {
+            "id": "Barista & meja seduh",
+            "en": "Barista & brew bar"
+          },
+          "ratio": "aspect-[4/3]"
+        }
+      ]
+    }
+  ]
+}

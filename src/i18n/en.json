@@ -1,0 +1,169 @@
+{
+  "nav": {
+    "home": "Home",
+    "story": "Our Story",
+    "menu": "Menu",
+    "gallery": "Gallery",
+    "community": "Community",
+    "contact": "Contact",
+    "roastery": "Roastery",
+    "bantul": "Bantul",
+    "wates": "Wates",
+    "about": "About",
+    "reserve": "Reserve",
+    "directions": "Directions",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "openMenu": "Open navigation",
+    "closeMenu": "Close navigation"
+  },
+  "common": {
+    "openNow": "Open now",
+    "closedNow": "Closed now",
+    "hoursShort": "08:00–24:00 WIB",
+    "typicalSpend": "Typical Rp 25,000–50,000",
+    "reviews": "Google reviews",
+    "viewBranch": "Branch details",
+    "getDirections": "Get directions",
+    "orderWhatsapp": "Order on WhatsApp",
+    "priceTodo": "View full menu",
+    "bestSeller": "Signature",
+    "chooseBranchTitle": "Choose a branch first",
+    "chooseBranchSubtitle": "Select which Toska Kahve branch you would like to visit or message.",
+    "whatsappUnconfirmedNote": "Message us directly on WhatsApp.",
+    "copy": "Copy",
+    "copied": "Copied",
+    "close": "Close",
+    "ownerChecklistLink": "",
+    "realPhotosNote": "",
+    "expandPhoto": "Expand view",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "home": {
+    "heroEyebrow": "Specialty Coffee & Roastery · Bantul & Wates, Yogyakarta",
+    "heroHeadline": "A place to belong. A coffee worth coming back for.",
+    "heroSub": "At Toska Kahve, every cup carries the care of a team that believes good things take patience, practice, and heart. Come as you are — for a quiet moment, a long conversation, or a familiar place that feels like a second home.",
+    "heroConfirmNote": "",
+    "heroCtaPrimary": "Explore Menu",
+    "heroCtaSecondary": "Discover Our Story",
+    "heroPhotoCaption": "The Toska Kahve experience",
+    "proof": {
+      "bantulLabel": "Bantul · 29 Dec 2026",
+      "watesLabel": "Wates · 29 Dec 2026",
+      "hoursLabel": "Open daily",
+      "sinceLabel": "Two branches",
+      "sinceSub": "Bantul & Wates"
+    },
+    "storyTitle": "More than coffee. A place to call your own.",
+    "storyLead": "Every meaningful place is built with perseverance, care, and people who give their best — day after day.",
+    "storyBody": "Toska Kahve is shaped by a journey of hard work, steady learning, and a shared love for serving good coffee. Behind every cup is a team that pays attention to the details: preparing each order with care, welcoming every guest with warmth, and making the everyday moments matter. We believe a café should be more than somewhere to stop by. It should be a place where you can settle in, meet your people, focus on your work, celebrate small wins, or simply take a breath. Whether you visit Bantul or Wates, we hope you feel the same thing: you are always welcome here. Toska Kahve — your second home, one cup at a time.",
+    "storyCta": "Read full story",
+    "storyRoasteryCta": "Explore roastery & beans",
+    "bestSellersTitle": "Curated Menu",
+    "bestSellersSub": "Explore a selection of Toska Kahve favourites, then open the full menu for the complete selection and current prices.",
+    "bestSellersCta": "Open full menu & order",
+    "dessertPendingNote": "",
+    "galleryTitle": "Space & Craft Gallery",
+    "gallerySub": "Click any frame to open the expanded viewer. Slots are wired for real local photos dropped into /public/images/.",
+    "roasteryTitle": "Bean to Cup",
+    "roasterySub": "Three quiet moments behind every pour at Toska Kahve.",
+    "roasteryCta": "Explore roastery",
+    "communityTitle": "Community & Instagram",
+    "communitySub": "Follow the everyday moments, coffee, and stories from the Toska Kahve community.",
+    "communityCta": "Follow Toska Kahve on Instagram",
+    "communityShareHint": "Tag @toska_kahve when you share your moments with us.",
+    "contactTitle": "Location & Contact",
+    "contactSub": "Two branches in Yogyakarta with live open/closed status in Asia/Jakarta (WIB) time.",
+    "faqTitle": "Questions",
+    "faqItems": [
+      {
+        "q": "Is Wi-Fi available?",
+        "a": "Yes. Complimentary Wi-Fi is available for guests."
+      },
+      {
+        "q": "What payment methods do you accept?",
+        "a": "We accept all payment methods available at the café. Our team will be happy to assist you."
+      },
+      {
+        "q": "Can I order delivery?",
+        "a": "Yes, delivery is available. Contact your preferred branch through WhatsApp to arrange your order."
+      },
+      {
+        "q": "Can I reserve a table or ask about an event?",
+        "a": "Of course. Send your preferred branch a message on WhatsApp and our team will help you."
+      }
+    ]
+  },
+  "menuPage": {
+    "title": "Menu",
+    "subtitle": "Explore the menu by category, or open our full menu for the complete selection and current prices.",
+    "searchPlaceholder": "Search coffee, matcha, food...",
+    "branchFilterLabel": "Branch:",
+    "allBranchesNote": "Showing menu items at",
+    "emptyTitle": "No items found",
+    "emptyBody": "Try another search term or return to All categories.",
+    "addToBag": "Add",
+    "bagTitle": "WhatsApp Order List",
+    "bagEmpty": "Tap items to compose a prefilled WhatsApp message.",
+    "bagSend": "Send to WhatsApp",
+    "deliveryTitle": "Order Delivery",
+    "deliverySub": "Delivery is available. Contact the branch directly to arrange your order.",
+    "clearSearch": "Clear search"
+  },
+  "roasteryPage": {
+    "title": "Roastery & Beans",
+    "subtitle": "Fresh-roasted beans from Bantul for home brewers and café partners.",
+    "beansTitle": "Roasted Bean List",
+    "filterBrewLabel": "Brew method:",
+    "allBrew": "All",
+    "wholesaleTitle": "Ask About Beans & Wholesale",
+    "wholesaleBody": "For cafés, hospitality partners, or regular home brewing, reach out directly on WhatsApp.",
+    "wholesaleCta": "Ask on WhatsApp"
+  },
+  "branchPage": {
+    "address": "Address",
+    "hours": "Opening hours",
+    "phone": "Phone",
+    "typicalSpend": "Typical spend",
+    "rating": "Google rating",
+    "facilities": "Facilities",
+    "delivery": "Delivery",
+    "mapNote": "Open Google Maps for directions to this branch.",
+    "backHome": "Back to home",
+    "switchOther": "View other branch"
+  },
+  "aboutPage": {
+    "title": "About Toska Kahve",
+    "subtitle": "A welcoming coffee home built on perseverance, teamwork, and care in every cup.",
+    "storyTitle": "Our Story",
+    "storyBody": "Every story begins with a decision to keep going. Toska Kahve has grown through hard work, patience, and the commitment to do each part of the work with care. What guests enjoy in a cup is supported by many thoughtful hands — from the team preparing the space to the people behind the bar, making every visit feel personal.",
+    "teamTitle": "Team & Baristas",
+    "teamBody": "Our team is at the heart of Toska Kahve. Every day, they bring focus, precision, and genuine hospitality to the details of their work — so every guest is welcomed, every order is handled with care, and every visit feels familiar.",
+    "sourcingTitle": "Coffee Sourcing",
+    "sourcingBody": "We believe a good coffee experience is built on respect for the craft and attention at every step. From preparation to the final pour, our aim is simple: serve with consistency, care, and pride.",
+    "visitTitle": "Visit Us"
+  },
+  "reservePage": {
+    "title": "Reservations & Events",
+    "subtitle": "This form opens WhatsApp with a prefilled message — no server or account required.",
+    "confirmRule": "Send your request directly to the branch team on WhatsApp.",
+    "name": "Name",
+    "namePlaceholder": "Your full name",
+    "branch": "Choose branch",
+    "date": "Date",
+    "time": "Time (WIB)",
+    "guests": "Guests",
+    "note": "Note (optional)",
+    "notePlaceholder": "For example: rooftop table, power outlets, or group event",
+    "submit": "Send via WhatsApp",
+    "previewTitle": "WhatsApp Message Preview",
+    "rulesNote": "Our team will help with your reservation or event enquiry."
+  },
+  "footer": {
+    "tagline": "Specialty coffee shop & roastery in Bantul and Wates, Yogyakarta.",
+    "pagesTitle": "Navigation",
+    "privacyNote": "",
+    "placeholderNote": ""
+  }
+}
